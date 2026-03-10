@@ -1,6 +1,5 @@
 # JRapidJson
 
-[![Maven Central](https://img.shields.io/maven-central/v/com.github.jrapidjson/jrapidjson.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.jrapidjson/jrapidjson)
 [![Javadoc](https://img.shields.io/badge/javadoc-latest-blue.svg)](https://jrapidjson.github.io/jrapidjson/javadoc/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Java](https://img.shields.io/badge/Java-8%2B-green.svg)](https://openjdk.org/)
